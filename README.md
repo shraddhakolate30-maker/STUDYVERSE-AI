@@ -572,7 +572,7 @@ Interactive API docs will be available at `http://localhost:8000/docs`.
 
 ## 22. Author and Acknowledgements
 
-- **Author:**Shraddha Kolate
+- **Author:** Shraddha Kolate
 - **Program:** ShadowFox AI Engineering Internship (Beginner & Intermediate Level Project Submission)
 - **GitHub:** https://github.com/shraddhakolate30-maker
 - **LinkedIn:** https://www.linkedin.com/in/shraddha-k-749802388/
