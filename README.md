@@ -4,7 +4,7 @@
 
 **STUDYVERSE AI** is a full-stack, AI-powered student learning web application built with React, TypeScript, Tailwind CSS, Express, and the Google Gemini API. It combines an 11-section student learning workspace with a 12th module — **AI Document Intelligence** — implementing an Intermediate-level Retrieval-Augmented Generation (RAG) system for grounded question answering over uploaded PDF and TXT study materials.
 
-- **Repository URL:** `https://github.com/<your-username>/<your-repo-name>` *(placeholder — replace with your repository URL)*
+- **Repository URL:**  https://github.com/shraddhakolate30-maker/STUDYVERSE-AI
 - **Submission Context:** ShadowFox AI Engineering Internship (Beginner + Intermediate Level)
 - **Design Theme:** Matte Black (`#0D0D0F`) & Charcoal (`#19191F`) with Soft Pastel accents — Lavender (`#C8B6FF`), Pink (`#F4B8D0`), Mint (`#B8E6D0`), and Peach (`#FFD6B0`)
 
@@ -572,10 +572,10 @@ Interactive API docs will be available at `http://localhost:8000/docs`.
 
 ## 22. Author and Acknowledgements
 
-- **Author:** `<Your Name>` *(placeholder — replace with your full name)*
+- **Author:**Shraddha Kolate
 - **Program:** ShadowFox AI Engineering Internship (Beginner & Intermediate Level Project Submission)
-- **GitHub:** `https://github.com/<your-username>` *(placeholder)*
-- **LinkedIn:** `https://linkedin.com/in/<your-profile>` *(placeholder)*
+- **GitHub:** https://github.com/shraddhakolate30-maker
+- **LinkedIn:** https://www.linkedin.com/in/shraddha-k-749802388/
 
 ### Acknowledgements
 - Google Gemini API (`@google/genai` and `google-genai`) for `gemini-helium`, `gemini-embedding-2`, and `gemini-2.5-flash` support.
