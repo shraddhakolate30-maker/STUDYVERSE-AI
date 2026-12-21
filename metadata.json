@@ -1,0 +1,6 @@
+{
+  "name": "STUDYVERSE AI",
+  "description": "Your Learning. Your Pace. Your AI Companion. An AI-powered student learning platform featuring interactive quizzes, PDF notes analysis, concept explanations, English-Marathi pronunciation support, vocabulary building, answer improvement, smart study planning, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
