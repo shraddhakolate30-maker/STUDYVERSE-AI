@@ -535,18 +535,23 @@ Interactive API docs will be available at `http://localhost:8000/docs`.
 
 ## 19. Screenshots
 
-*(Placeholders — capture and place your screenshots inside a `docs/screenshots/` folder, then update the paths below.)*
+### 1. Home Dashboard
+![Home Dashboard](docs/screenshots/Screenshot%202026-12-22%20200000.png)
 
-| Screen | Preview |
-| :--- | :--- |
-| **Home Dashboard** | `![Home Dashboard](docs/screenshots/home-dashboard.png)` |
-| **AI Document Intelligence — Upload & Indexed Documents** | `![AI Document Intelligence Upload](docs/screenshots/doc-intelligence-upload.png)` |
-| **AI Document Intelligence — Grounded Answer & Source Context** | `![AI Document Intelligence QA](docs/screenshots/doc-intelligence-qa.png)` |
-| **AI Quiz Generator & Interactive Feedback** | `![AI Quiz Generator](docs/screenshots/quiz-generator.png)` |
-| **Pronunciation Assistant (English + Marathi)** | `![Pronunciation Assistant](docs/screenshots/pronunciation-assistant.png)` |
-| **My Progress Analytics** | `![My Progress](docs/screenshots/my-progress.png)` |
+### 2. AI Document Intelligence – Upload & Indexed Documents
+![AI Document Intelligence Upload](docs/screenshots/Screenshot%202026-12-22%20200102.png)
 
----
+### 3. AI Document Intelligence – Answer & Source Context
+![AI Document Intelligence Answer](docs/screenshots/Screenshot%202026-12-22%20201447.png)
+
+### 4. AI Quiz Generator
+![AI Quiz Generator](docs/screenshots/Screenshot%202026-12-22%20201556.png)
+
+### 5. Pronunciation Assistant
+![Pronunciation Assistant](docs/screenshots/Screenshot%202026-12-22%20201633.png)
+
+### 6. My Progress Analytics
+![My Progress Analytics](docs/screenshots/Screenshot%202026-12-22%20201711.png)
 
 ## 20. Limitations
 
